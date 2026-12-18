@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duplessys.com.br/sitemap.xml
