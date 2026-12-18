@@ -34,22 +34,23 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-const versions = document.querySelector(".versoes");
-const layouts = document.querySelectorAll(".telas a");
-const choices = versions.querySelectorAll("button");
+document.querySelectorAll(".versoes").forEach((versions) => {
+  const layouts = versions.closest("article").querySelectorAll(".telas a");
+  const choices = versions.querySelectorAll("button");
 
-function selectLayout(index) {
-  choices.forEach((button, i) => {
-    button.setAttribute("aria-pressed", String(i === index));
-    layouts[i].hidden = i !== index;
+  function selectLayout(index) {
+    choices.forEach((button, i) => {
+      button.setAttribute("aria-pressed", String(i === index));
+      layouts[i].hidden = i !== index;
+    });
+  }
+
+  choices.forEach((button, index) => {
+    button.addEventListener("click", () => selectLayout(index));
   });
-}
-
-choices.forEach((button, index) => {
-  button.addEventListener("click", () => selectLayout(index));
+  selectLayout(0);
+  versions.hidden = false;
 });
-selectLayout(0);
-versions.hidden = false;
 
 const reportLink = document.querySelector(".explorar");
 const report = document.querySelector("#portfolio dialog");
