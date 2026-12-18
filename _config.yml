@@ -1,0 +1,4 @@
+# Materiais de planejamento e manutenção ficam somente no repositório.
+exclude:
+  - docs/
+  - README.md
