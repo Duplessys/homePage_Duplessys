@@ -97,6 +97,7 @@ if (detail.showModal) {
   gallery.classList.add("compacta");
 
   events.querySelectorAll(".telas a").forEach((link, index) => {
+    link.setAttribute("aria-haspopup", "dialog");
     link.addEventListener("click", event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
@@ -112,6 +113,7 @@ const report = document.querySelector("#painelMusical");
 const frame = report.querySelector("iframe");
 
 if (report.showModal) {
+  reportLink.setAttribute("aria-haspopup", "dialog");
   reportLink.addEventListener("click", (event) => {
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();

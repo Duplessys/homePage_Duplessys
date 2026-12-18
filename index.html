@@ -10,10 +10,11 @@
       <link rel="stylesheet" href="./css/style.css">
     </head>
     <body>
+        <a class="pular" href="#conteudo">Pular para o conteúdo principal</a>
         <header>
             <div class="barra">
                 <a href="#bemVindos" aria-label="Duplessys — início">
-                    <img src="assets/logos/logoEscuro.png" alt="Duplessys Sistemas de Informação" class="logoimg">
+                    <img src="assets/logos/logoEscuro.png" alt="Duplessys Sistemas de Informação" class="logoimg" width="907" height="283">
                 </a>
                 <button class="menuBotao" aria-expanded="false" aria-controls="menu" aria-label="Menu" hidden>☰</button>
                 <nav id="menu" aria-label="Principal">
@@ -26,7 +27,7 @@
             </div>
         </header>
 
-        <main>
+        <main id="conteudo" tabindex="-1">
             <section id="bemVindos" class="hero">
                 <div class="abertura">
                     <div class="mensagem">
@@ -114,7 +115,7 @@
                         <p>Usamos um histórico pessoal do YouTube Music para descobrir quando a música acompanha a rotina. No painel, escolha um mês e veja como os horários mudam ao longo da semana.</p>
                         <a class="explorar" href="https://app.powerbi.com/view?r=eyJrIjoiYjA4MzY5ZjMtZTFiYS00NmJhLTkwMmEtNDc2NTRhZTlhNjUwIiwidCI6Ijg2NzYxMjJlLTg2OTYtNDg4NS05YTU3LTJmN2EyMjZkYWRlMCJ9">Explorar o painel <span aria-hidden="true">→</span></a>
                     </div>
-                    <img src="assets/portfolio/musica.png" alt="Mapa de calor de reproduções por dia e hora, com rankings de artistas e gêneros." width="1155" height="656" loading="lazy">
+                    <img src="assets/portfolio/musica.png" alt="Entre as 13.369 reproduções, o mapa de calor mostra picos às quartas-feiras, às 10h e às 20h. Neo Folk lidera os gêneros." width="1157" height="658" loading="lazy">
                 </article>
 
                 <article id="eventos" class="eventos">
@@ -129,8 +130,8 @@
                         <p class="credito">Criação visual da Duplessys com dados fictícios do treinamento Dashway, de Karen Abecia, adaptados para o exercício.</p>
                     </div>
                     <div class="telas">
-                        <a href="assets/portfolio/eventos-1.webp"><img src="assets/portfolio/eventos-1.webp" alt="Versão infantil com filtros no topo e indicadores à esquerda." loading="lazy">Ampliar versão infantil ↗</a>
-                        <a href="assets/portfolio/eventos-2.webp"><img src="assets/portfolio/eventos-2.webp" alt="Versão corporativa com filtros laterais e abas no topo." loading="lazy">Ampliar versão corporativa ↗</a>
+                        <a href="assets/portfolio/eventos-1.webp"><img src="assets/portfolio/eventos-1.webp" width="1280" height="670" alt="Painel infantil com filtros de ano e mês no topo. O faturamento de 30,99 milhões aparece entre os totais de eventos e convidados, à esquerda." loading="lazy">Ampliar versão infantil ↗</a>
+                        <a href="assets/portfolio/eventos-2.webp"><img src="assets/portfolio/eventos-2.webp" width="1280" height="670" alt="Painel corporativo com filtros à esquerda e abas no topo. O faturamento de 30,99 milhões fica abaixo do total de convidados." loading="lazy">Ampliar versão corporativa ↗</a>
                     </div>
                 </article>
 
@@ -141,7 +142,7 @@
                         <h3>Quantos incidentes ainda estão em aberto?</h3>
                         <p>Adaptação de uma solução profissional que reuniu dados do Jira, do SDM e de controles internos.</p>
                         <a href="assets/portfolio/operacao.webp">
-                            <img src="assets/portfolio/operacao.webp" alt="Incidentes abertos, encerrados e em fila, por mês, criticidade e área." loading="lazy">
+                            <img src="assets/portfolio/operacao.webp" width="1280" height="720" alt="Em 2024, dos 1.090 incidentes abertos, 1.063 foram fechados e 27 permaneceram em fila." loading="lazy">
                             Ampliar imagem ↗
                         </a>
                     </article>
@@ -154,8 +155,8 @@
                             <button type="button" aria-pressed="false">Inglês · 2016</button>
                         </div>
                         <div class="telas">
-                            <a href="assets/portfolio/emendas.webp"><img src="assets/portfolio/emendas.webp" alt="Comparação anual de valores empenhados e gastos e distribuição por função." loading="lazy">Ampliar exemplo em português ↗</a>
-                            <a href="assets/portfolio/emendas-en.png"><img src="assets/portfolio/emendas-en.png" alt="Visão geral em inglês com 2016 selecionado e distribuição por região, autor e finalidade." loading="lazy">Ampliar exemplo em inglês ↗</a>
+                            <a href="assets/portfolio/emendas.webp"><img src="assets/portfolio/emendas.webp" width="1280" height="602" alt="Em 2020, o painel registra 35,2 bilhões de reais empenhados e 16,1 bilhões gastos." loading="lazy">Ampliar exemplo em português ↗</a>
+                            <a href="assets/portfolio/emendas-en.png"><img src="assets/portfolio/emendas-en.png" width="1905" height="920" alt="Painel em inglês. Em 2016, os gastos somaram 2 bilhões de reais, 28% dos 7,2 bilhões previstos." loading="lazy">Ampliar exemplo em inglês ↗</a>
                         </div>
                     </article>
                     <article id="agendamentos">
@@ -163,7 +164,7 @@
                         <h3>Qual é a taxa de faltas nos atendimentos?</h3>
                         <p>Dos 744 agendamentos, 107 resultaram em faltas. O painel permite investigar como essa taxa de 14,38% varia por período, especialidade e estado.</p>
                         <a href="assets/portfolio/ab-health.png">
-                            <img src="assets/portfolio/ab-health.png" alt="Painel de agendamentos com taxa de faltas, evolução mensal e mapa de atendimentos." loading="lazy">
+                            <img src="assets/portfolio/ab-health.png" width="1393" height="741" alt="Setembro teve o menor número de comparecimentos, com 37. Nutricionista foi a especialidade com mais atendimentos, com 216." loading="lazy">
                             Ampliar imagem ↗
                         </a>
                     </article>
@@ -172,7 +173,7 @@
                         <h3>Como as equipes se distribuem por departamento?</h3>
                         <p>Painel com criação visual própria a partir de uma base fornecida em desafio de análise de dados.</p>
                         <a href="assets/portfolio/pessoas.webp">
-                            <img src="assets/portfolio/pessoas.webp" alt="Indicadores de RH por departamento, nível profissional e faixa etária." loading="lazy">
+                            <img src="assets/portfolio/pessoas.webp" width="1280" height="688" alt="Comercial tem a maior equipe, seguido por Produção e Financeiro. As barras mostram a composição por nível profissional." loading="lazy">
                             Ampliar imagem ↗
                         </a>
                     </article>
