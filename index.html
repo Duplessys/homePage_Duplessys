@@ -134,6 +134,7 @@
                     </div>
                 </article>
 
+                <h3 class="outros">Outras perguntas, outros painéis</h3>
                 <div class="galeria">
                     <article id="operacao">
                         <small>Indicadores de operação</small>
@@ -177,13 +178,20 @@
                     </article>
                 </div>
                 <p class="ponte"><a href="#contato">O que você gostaria de descobrir com os dados da sua empresa? →</a></p>
-                <dialog aria-labelledby="tituloPainel">
+                <dialog id="painelMusical" aria-labelledby="tituloPainel">
                     <div class="painelTopo">
                         <strong id="tituloPainel">Music Analytics</strong>
                         <a target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiYjA4MzY5ZjMtZTFiYS00NmJhLTkwMmEtNDc2NTRhZTlhNjUwIiwidCI6Ijg2NzYxMjJlLTg2OTYtNDg4NS05YTU3LTJmN2EyMjZkYWRlMCJ9">Abrir no Power BI ↗</a>
                         <form method="dialog"><button autofocus>Fechar ×</button></form>
                     </div>
                     <iframe title="Music Analytics — histórico de consumo musical" allowfullscreen></iframe>
+                </dialog>
+                <dialog id="detalhe" aria-labelledby="assunto">
+                    <div class="painelTopo">
+                        <small id="assunto"></small>
+                        <form method="dialog"><button autofocus>Fechar ×</button></form>
+                    </div>
+                    <div class="conteudo"></div>
                 </dialog>
             </section>
 
@@ -204,32 +212,58 @@
                 </div>
             </section>
 
-            <section id="quemSomos" class="secao">
-                <h2>Quem somos</h2>
-                <p>A Duplessys Sistemas de Informação nasceu em 2020 com a proposta de oferecer uma abordagem diferente para projetos de dados.</p>
-                <p>Ao longo dos anos percebemos que muitas soluções são apresentadas como respostas universais, independentemente do porte ou da realidade de cada empresa.</p>
-                <p>Sabemos que cada organização possui seus próprios desafios, processos e objetivos. Por isso, dificilmente uma solução padronizada atenderá todos os cenários.</p>
-                <p>Na Duplessys buscamos compreender a realidade de cada cliente e suas necessidades antes de definir a tecnologia mais adequada para cada projeto.</p>
+            <section id="quemSomos" class="secao sobre">
+                <div class="missao">
+                    <div>
+                        <h2>Sobre a Duplessys</h2>
+                        <p class="destaque">Nossa missão</p>
+                    </div>
+                    <div>
+                        <p>Ajudamos empresas a tomar decisões com informações em que possam confiar e que suas equipes consigam usar no dia a dia.</p>
+                        <p>Para uma empresa, isso pode significar organizar uma planilha de custos. Para outra, reunir dados de vários sistemas. Na Duplessys, a escolha da tecnologia começa pelo que cada equipe precisa descobrir e leva em conta o que ela consegue manter.</p>
+                    </div>
+                </div>
+                <div class="fundadora">
+                    <div>
+                        <h3>Quem fundou a Duplessys</h3>
+                        <p class="destaque">Por trás de cada painel, alguém que já esteve do outro lado da planilha.</p>
+                        <p class="assinatura"><strong>Tayssa Dias Teixeira</strong>Fundadora e especialista em dados</p>
+                    </div>
+                    <div>
+                        <p>Na época em que eu trabalhava como secretária, uma das minhas tarefas era reunir as despesas do departamento. Eu sabia de onde vinha cada valor. Quem recebia o relatório precisava entender os gastos sem ter que refazer o meu caminho pela planilha.</p>
+                        <p>Levei essa preocupação comigo quando fundei a Duplessys, em 2020. Até hoje, antes de entregar um painel, faço a mesma pergunta. <em>“Quem vai usar consegue encontrar a resposta sem que eu precise explicar a tela?”</em></p>
+                    </div>
+                </div>
             </section>
 
-            <section id="contato" class="secao">
-                <h2>Vamos Conversar?</h2>
-                <p>Na Duplessys acreditamos que nem sempre a melhor solução é a tecnologia mais sofisticada ou a ferramenta mais conhecida, mas aquela que melhor atende aos objetivos de cada projeto.</p>
-                <p>Por isso, o primeiro passo é compreender o contexto antes de definir qualquer solução.</p>
-                <p>Se você deseja organizar informações, estruturar processos ou entender como os dados podem apoiar as decisões do seu negócio, será um prazer conhecer o seu projeto.</p>
-                <p><img src="assets/icons/message.svg" class="icons" alt="E-mail"><a href="mailto:contato@duplessys.com.br">contato@duplessys.com.br</a></p>
-                <p><img src="assets/icons/whatsapp.svg" class="icons" alt="WhatsApp"><a href="https://wa.me/5511965752024?text=Olá,%20vim%20pelo%20site%20da%20Duplessys">+55 (11) 96575-2024</a></p>
-                <p><img src="assets/icons/instagram.svg" class="icons" alt="Instagram"><a href="https://www.instagram.com/duplessys_">@duplessys_</a></p>
-                <p><img src="assets/icons/linkedin.svg" class="icons" alt="LinkedIn"><a href="https://www.linkedin.com/in/tayssa-dias-teixeira-5819a54b/">Tayssa Dias Teixeira</a></p>
-           </section>
+            <section id="contato" class="contato" tabindex="-1">
+                <div class="secao">
+                    <div>
+                        <h2>Vamos conversar?</h2>
+                        <p class="destaque">Qual informação você precisa obter hoje e o que dificulta esse trabalho?</p>
+                        <p>Se preferir, comece com um exemplo do seu dia a dia.</p>
+                    </div>
+                    <div class="canais">
+                        <a class="whats" href="https://wa.me/5511965752024?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Duplessys"><img src="assets/icons/whatsapp.svg" class="icons" alt="">Conversar pelo WhatsApp</a>
+                        <a href="mailto:contato@duplessys.com.br">contato@duplessys.com.br</a>
+                    </div>
+                </div>
+            </section>
         </main>
 
+        <a class="atalho-contato" href="#contato" aria-label="Ir para contato" title="Ir para contato" hidden>
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 18 3 21V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4Z"/>
+                <path d="M8 9h8M8 13h5"/>
+            </svg>
+        </a>
+
         <footer>
-            <p>Duplessys Sistemas de Informação
-                <br>São Paulo • SP  • Brasil
-                <br><a href="mailto:contato@duplessys.com.br">contato@duplessys.com.br</a>
-            </p>
-            <p>&copy; 2026 Duplessys. Todos os direitos reservados.</p>
+            <div>© 2026 Duplessys Sistemas de Informação<br>São Paulo · SP · Brasil</div>
+            <div class="redes">
+                <a href="https://www.linkedin.com/in/tayssa-dias-teixeira-5819a54b/">LinkedIn da Tayssa ↗</a>
+                <a href="https://www.instagram.com/duplessys_">Instagram da Duplessys ↗</a>
+            </div>
         </footer>
     </body>
 </html>
