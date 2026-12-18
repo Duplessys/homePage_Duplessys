@@ -5,32 +5,186 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <meta name="description" content="Duplessys Sistemas de Informação: soluções em banco de dados, modelagem, indicadores e dashboards para transformar dados em decisões de negócio.">
       <title>Conheça a Duplessys</title>
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+      <script defer src="js/main.js"></script>
       <link rel="stylesheet" href="./css/reset.css">
       <link rel="stylesheet" href="./css/style.css">
     </head>
     <body>
         <header>
-            <img src="assets/logos/logoEscuro.png"
-                 class="logoimg"
-                 alt="Logotipo Duplessys Sistemas de Informação">
-            <nav class="menuSuperior">
-                <a href="#bemVindos">Bem-vindo</a>
-                <a href="#quemSomos">Quem Somos</a>
-                <a href="#oQueFazemos">O que Fazemos</a>
-                <a href="#portfolio">Portfólio</a>
-                <a href="#contato">Contato</a>
-            </nav>
+            <div class="barra">
+                <a href="#bemVindos" aria-label="Duplessys — início">
+                    <img src="assets/logos/logoEscuro.png" alt="Duplessys Sistemas de Informação" class="logoimg">
+                </a>
+                <button class="menuBotao" aria-expanded="false" aria-controls="menu" aria-label="Menu" hidden>☰</button>
+                <nav id="menu" aria-label="Principal">
+                    <a href="#oQueFazemos">Soluções</a>
+                    <a href="#portfolio">Portfólio</a>
+                    <a href="#comoTrabalhamos">Como trabalhamos</a>
+                    <a href="#quemSomos">Sobre</a>
+                </nav>
+                <a class="conversar" href="#contato">Conversar</a>
+            </div>
         </header>
 
-        <main class="conteudo">
-            <section id="bemVindos" class="secao hero">
-                <div class="heroConteudo">
-                    <img src="assets/logos/logoTransparente.png" class="bvimg" alt="Duplessys Sistemas de Informação">
-                    <h1 class="slogan">Dados confiáveis para decisões inteligentes.</h1>
+        <main>
+            <section id="bemVindos" class="hero">
+                <div class="abertura">
+                    <div class="mensagem">
+                        <h1>Dados confiáveis<br>para decisões<br><span>inteligentes.</span></h1>
+                        <p><strong>Somos uma consultoria de dados.</strong> Desenvolvemos soluções que vão da organização de planilhas à construção de dashboards, de acordo com a realidade de cada empresa.</p>
+                        <div class="acoes">
+                            <a class="projetos" href="#portfolio">Conheça nossos projetos <span aria-hidden="true">→</span></a>
+                            <a class="conversar" href="#contato">Vamos conversar?</a>
+                        </div>
+                    </div>
+                    <div class="grafico" aria-hidden="true">
+                        <img src="assets/images/fluxo.svg" alt="">
+                    </div>
                 </div>
+            </section>
+
+            <section id="oQueFazemos" class="secao solucoes">
+                <h2>O que fazemos</h2>
+                <p class="introducao">Todo projeto começa com uma pergunta. <strong>Qual é a sua?</strong></p>
+                <div class="servicos">
+                    <article>
+                        <div class="especialidade">
+                            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="30" height="32" rx="3"/><path d="M4 15h30M14 15v23M4 26h17"/><path class="traco" d="M26 29h16m-6-6 6 6-6 6"/></svg>
+                            Planilhas e automação
+                        </div>
+                        <h3>Todo mês você junta as mesmas planilhas?</h3>
+                        <p>Reunimos os arquivos em um único relatório e automatizamos a atualização para que você possa conferir os resultados sem copiar e colar dados.</p>
+                        <details>
+                            <summary>Excel, Power Query e VBA</summary>
+                            <p>Criamos rotinas para importar arquivos, padronizar colunas e sinalizar registros que precisam de revisão antes do fechamento.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <div class="especialidade">
+                            <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="15" cy="10" rx="11" ry="5"/><path d="M4 10v22a11 5 0 0 0 22 0V10M4 21a11 5 0 0 0 22 0"/><path class="traco" d="M31 13h4l5-5M31 24h10M31 35h4l5 5"/></svg>
+                            Integração e qualidade
+                        </div>
+                        <h3>Vendas e financeiro mostram totais diferentes?</h3>
+                        <p>Investigamos onde os números divergem, alinhamos as regras de cálculo com as equipes e integramos os dados dos sistemas.</p>
+                        <details>
+                            <summary>Modelagem e integração de dados</summary>
+                            <p>Mapeamos as relações entre tabelas, verificamos duplicidades e estruturamos pipelines de dados para consolidar e validar as informações.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <div class="especialidade">
+                            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36a20 20 0 1 1 36 0M10 19l4 3M24 12v5M38 19l-4 3"/><path class="traco" d="M24 32l9-11"/><circle cx="24" cy="32" r="3"/></svg>
+                            Desempenho SQL
+                        </div>
+                        <h3>Seu relatório demora horas para ficar pronto?</h3>
+                        <p>Identificamos as consultas que atrasam o relatório, otimizamos o processamento e comparamos os tempos antes e depois, conferindo os resultados.</p>
+                        <details>
+                            <summary>Diagnóstico e otimização SQL</summary>
+                            <p>Analisamos planos de execução, índices e rotinas de banco de dados. Testamos as alterações com os mesmos parâmetros para verificar o ganho de desempenho e a consistência dos dados.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <div class="especialidade">
+                            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 7v34h38M13 34v-7M23 34V22M33 34V18"/><path class="traco" d="M11 20l10-7 7 2L40 5"/><circle cx="40" cy="5" r="3"/></svg>
+                            Indicadores e dashboards
+                        </div>
+                        <h3>Quais números merecem sua atenção?</h3>
+                        <p>Definimos com você os indicadores que orientam suas decisões e criamos painéis para acompanhar metas, comparar períodos e investigar variações.</p>
+                        <details>
+                            <summary>Business Intelligence e visualização</summary>
+                            <p>Modelamos os dados, validamos as métricas e desenvolvemos dashboards em Power BI, Excel ou Looker Studio, com filtros adequados a quem vai usar o painel.</p>
+                        </details>
+                    </article>
+                </div>
+                <div class="proximos">
+                    <a href="#portfolio">Ver projetos <span aria-hidden="true">→</span></a>
+                    <a href="#contato">Conversar sobre meu projeto <span aria-hidden="true">→</span></a>
+                </div>
+            </section>
+
+            <section id="portfolio" class="secao portfolio">
+                <h2>Portfólio</h2>
+                <p class="pergunta">“Mas eu não produzo dados para analisar…”</p>
+                <p>Uma agenda de atendimentos, uma lista de pedidos ou até um histórico de músicas podem revelar padrões. A pergunta é o que você quer descobrir.</p>
+
+                <article id="musica" class="musica">
+                    <div>
+                        <small>Music Analytics · Power BI</small>
+                        <h3>Em que horário você mais ouve música?</h3>
+                        <p>Usamos um histórico pessoal do YouTube Music para descobrir quando a música acompanha a rotina. No painel, escolha um mês e veja como os horários mudam ao longo da semana.</p>
+                        <a class="explorar" href="https://app.powerbi.com/view?r=eyJrIjoiYjA4MzY5ZjMtZTFiYS00NmJhLTkwMmEtNDc2NTRhZTlhNjUwIiwidCI6Ijg2NzYxMjJlLTg2OTYtNDg4NS05YTU3LTJmN2EyMjZkYWRlMCJ9">Explorar o painel <span aria-hidden="true">→</span></a>
+                    </div>
+                    <img src="assets/portfolio/musica.png" alt="Mapa de calor de reproduções por dia e hora, com rankings de artistas e gêneros." width="1155" height="656" loading="lazy">
+                </article>
+
+                <article id="eventos" class="eventos">
+                    <div>
+                        <small>Gestão de eventos · Excel</small>
+                        <h3>Como apresentar os mesmos dados a públicos diferentes?</h3>
+                        <p>São 2.195 eventos e 267.470 convidados nas duas telas. Compare onde aparecem o faturamento e os filtros em cada versão.</p>
+                        <div class="versoes" role="group" aria-label="Versão do painel de eventos" hidden>
+                            <button type="button" aria-pressed="true">Festas infantis</button>
+                            <button type="button" aria-pressed="false">Eventos corporativos</button>
+                        </div>
+                        <p class="credito">Criação visual da Duplessys com dados fictícios do treinamento Dashway, de Karen Abecia, adaptados para o exercício.</p>
+                    </div>
+                    <div class="telas">
+                        <a href="assets/portfolio/eventos-1.webp"><img src="assets/portfolio/eventos-1.webp" alt="Versão infantil com filtros no topo e indicadores à esquerda." loading="lazy">Ampliar versão infantil ↗</a>
+                        <a href="assets/portfolio/eventos-2.webp"><img src="assets/portfolio/eventos-2.webp" alt="Versão corporativa com filtros laterais e abas no topo." loading="lazy">Ampliar versão corporativa ↗</a>
+                    </div>
+                </article>
+
+                <div class="galeria">
+                    <article id="operacao">
+                        <small>Indicadores de operação</small>
+                        <h3>Quantos incidentes ainda estão em aberto?</h3>
+                        <p>Adaptação de uma solução profissional que reuniu dados do Jira, do SDM e de controles internos.</p>
+                        <a href="assets/portfolio/operacao.webp">
+                            <img src="assets/portfolio/operacao.webp" alt="Incidentes abertos, encerrados e em fila, por mês, criticidade e área." loading="lazy">
+                            Ampliar imagem ↗
+                        </a>
+                    </article>
+                    <article id="emendas">
+                        <small>Emendas parlamentares</small>
+                        <h3>Quanto do valor empenhado foi gasto?</h3>
+                        <p>Investigação autoral em Excel sobre a execução de emendas parlamentares entre 2016 e 2021.</p>
+                        <a href="assets/portfolio/emendas.webp">
+                            <img src="assets/portfolio/emendas.webp" alt="Comparação anual de valores empenhados e gastos e distribuição por função." loading="lazy">
+                            Ampliar imagem ↗
+                        </a>
+                    </article>
+                    <article id="pessoas">
+                        <small>People Analytics</small>
+                        <h3>Como as equipes se distribuem por departamento?</h3>
+                        <p>Painel com criação visual própria a partir de uma base fornecida em desafio de análise de dados.</p>
+                        <a href="assets/portfolio/pessoas.webp">
+                            <img src="assets/portfolio/pessoas.webp" alt="Indicadores de RH por departamento, nível profissional e faixa etária." loading="lazy">
+                            Ampliar imagem ↗
+                        </a>
+                    </article>
+                </div>
+                <p class="ponte"><a href="#contato">O que você gostaria de descobrir com os dados da sua empresa? →</a></p>
+                <dialog aria-labelledby="tituloPainel">
+                    <div class="painelTopo">
+                        <strong id="tituloPainel">Music Analytics</strong>
+                        <a target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiYjA4MzY5ZjMtZTFiYS00NmJhLTkwMmEtNDc2NTRhZTlhNjUwIiwidCI6Ijg2NzYxMjJlLTg2OTYtNDg4NS05YTU3LTJmN2EyMjZkYWRlMCJ9">Abrir no Power BI ↗</a>
+                        <form method="dialog"><button autofocus>Fechar ×</button></form>
+                    </div>
+                    <iframe title="Music Analytics — histórico de consumo musical" allowfullscreen></iframe>
+                </dialog>
+            </section>
+
+            <section id="comoTrabalhamos" class="secao">
+                <h2>Como trabalhamos?</h2>
+                <p>Nossa metodologia de trabalho baseia-se em cinco etapas principais:</p>
+                <ul>
+                    <li>Levantamento e documentação do cenário atual (AS-IS);</li>
+                    <li>Modelagem e padronização das fontes de dados;</li>
+                    <li>Definição das transformações e tratamentos necessários;</li>
+                    <li>Estruturação das métricas e indicadores do negócio;</li>
+                    <li>Desenvolvimento da solução final, como relatórios ou dashboards.</li>
+                </ul>
+
             </section>
 
             <section id="quemSomos" class="secao">
@@ -41,52 +195,6 @@
                 <p>Na Duplessys buscamos compreender a realidade de cada cliente e suas necessidades antes de definir a tecnologia mais adequada para cada projeto.</p>
             </section>
 
-            <section id="oQueFazemos" class="secao">
-                <h2>O que fazemos</h2>
-                <p>Cada projeto começa com uma pergunta, aparentemente simples:</p>
-                <p><br>Qual objetivo estamos tentando alcançar?</p>
-                <p><br>Ao compreender o objetivo do projeto e a real necessidade do cliente, estruturamos os dados provenientes de diferentes sistemas, planilhas ou arquivos e transformá-los em uma base organizada, consistente e preparada para apoiar a tomada de decisão.</p>
-                <p>A solução é construída de acordo com o objetivo do projeto, e pode envolver desde a consolidação de dados até a construção de indicadores, relatórios e dashboards, utilizando as tecnologias mais adequadas para cada caso.</p>
-                <p>A tecnologia usada definida pela necessidade do projeto, e pode incluir bancos de dados, integrações, automações e ferramentas de visualização, sempre considerando a realidade de cada cliente.</p>
-                <h3>Como trabalhamos?</h3>
-                <p>Nossa metodologia de trabalho baseia-se em cinco etapas principais:</p>
-                <ul>
-                    <li>Levantamento e documentação do cenário atual (AS-IS);</li>
-                    <li>Modelagem e padronização das fontes de dados;</li>
-                    <li>Definição das transformações e tratamentos necessários;</li>
-                    <li>Estruturação das métricas e indicadores do negócio;</li>
-                    <li>Desenvolvimento da solução final, como relatórios ou dashboards.</li>
-                </ul>
-                
-            </section>
-            <section id="portfolio" class="secao">
-                <h2>Portfólio</h2>
-                <div class="portfolioGrid">
-                    <article class="portfolioCard">
-                        <!-- <img src="assets/portfolio/case1.jpg" alt="Case: dashboard de indicadores para empresa do setor de varejo" class="portfolioImg"> -->
-                        <h3>Dashboard - Consumo Musical</h3>
-                        <p>Dashboard construído com base no TakeOut do Google e enriquecido com dados do last.fm e curadoria pessoal.</p>
-                        <iframe 
-                            title="novoDashMusic" 
-                            width="1000" 
-                            height="622,5" 
-                            src="https://app.powerbi.com/view?r=eyJrIjoiYjA4MzY5ZjMtZTFiYS00NmJhLTkwMmEtNDc2NTRhZTlhNjUwIiwidCI6Ijg2NzYxMjJlLTg2OTYtNDg4NS05YTU3LTJmN2EyMjZkYWRlMCJ9" 
-                            frameborder="0" 
-                            allowFullScreen="true">
-                        </iframe>
-                    </article>
-                    <!-- <article class="portfolioCard">
-                        <img src="assets/portfolio/case2.jpg" alt="Case: consolidação de base de dados para empresa do setor de logística" class="portfolioImg">
-                        <h3>Empresa do setor de logística</h3>
-                        <p>Consolidação de bases de dados dispersas em uma única fonte confiável, reduzindo o tempo de geração de relatórios.</p>
-                    </article>
-                    <article class="portfolioCard">
-                        <img src="assets/portfolio/case3.jpg" alt="Case: modelagem de dados para empresa do setor de saúde" class="portfolioImg">
-                        <h3>Empresa do setor de saúde</h3>
-                        <p>Modelagem de dados e construção de base em BigQuery para apoiar decisões estratégicas da diretoria.</p>
-                    </article> -->
-                </div>
-            </section>
             <section id="contato" class="secao">
                 <h2>Vamos Conversar?</h2>
                 <p>Na Duplessys acreditamos que nem sempre a melhor solução é a tecnologia mais sofisticada ou a ferramenta mais conhecida, mas aquela que melhor atende aos objetivos de cada projeto.</p>
