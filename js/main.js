@@ -78,8 +78,10 @@ function openProject(project, index = 0) {
 // Sem suporte a dialog, os artigos continuam disponíveis com links diretos.
 if (detail.showModal) {
   const gallery = document.querySelector(".galeria");
+  // O documento inerte do template evita baixar imagens ao copiar os painéis.
+  const templates = document.createElement("template").content.ownerDocument;
   gallery.querySelectorAll("article").forEach(article => {
-    const project = article.cloneNode(true);
+    const project = templates.importNode(article, true);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "projeto";
