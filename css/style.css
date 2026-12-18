@@ -8,6 +8,7 @@
 :root {
   --azul: #031838;
   --verde: #c1d222;
+  --espaco-secao: clamp(40px, 5vw, 80px);
   --altura-menu: 104px;
 }
 
@@ -187,14 +188,24 @@ footer a { color: white; }
 }
 
 /* Soluções */
-.solucoes { padding-block: clamp(40px, 4vw, 72px); }
-.solucoes h2 {
+.solucoes {
+  width: 100%;
+  padding: var(--espaco-secao) max(6%, (100% - 1380px) / 2);
+  background: #f3f7fb;
+  border: 0;
+}
+.solucoes h2, .portfolio h2 {
   margin: 0;
-  font-size: clamp(32px, 3.4vw, 50px);
-  line-height: 1.15;
-  letter-spacing: -.04em;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 .solucoes .introducao {
+  font-size: clamp(28px, 3.2vw, 46px);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -.035em;
   margin: 10px 0 28px;
   text-wrap: balance;
 }
@@ -207,7 +218,8 @@ footer a { color: white; }
 .servicos article {
   display: flex;
   flex-direction: column;
-  background: #f3f7fb;
+  background: white;
+  border: 1px solid #e0e7ef;
   padding: 24px clamp(20px, 2vw, 36px) 12px;
   border-radius: 12px;
 }
@@ -272,8 +284,8 @@ footer a { color: white; }
 }
 
 /* Portfólio */
-.portfolio { font-size: 16px; padding-block: clamp(40px, 5vw, 76px); }
-.portfolio h2, .portfolio small {
+.portfolio { font-size: 16px; padding-block: var(--espaco-secao); border: 0; }
+.portfolio small {
   margin: 0;
   color: #154e9e;
   font-size: 14px;
@@ -411,7 +423,7 @@ body:has(dialog[open]) { overflow: hidden; }
   display: grid;
   grid-template-columns: 2fr 3fr;
   gap: 6%;
-  padding-block: clamp(40px, 6vw, 90px);
+  padding-block: var(--espaco-secao);
   border: none;
 }
 .metodo h2 { margin: 0; font-size: 16px; text-transform: uppercase; letter-spacing: .08em; }
@@ -435,7 +447,7 @@ body:has(dialog[open]) { overflow: hidden; }
   display: grid;
   grid-template-columns: 2fr 3fr;
   gap: 6%;
-  padding-block: clamp(40px, 5vw, 80px);
+  padding-block: var(--espaco-secao);
   border: 0;
   font-size: 17px;
 }
@@ -453,7 +465,33 @@ body:has(dialog[open]) { overflow: hidden; }
 .destaque { font-size: clamp(28px, 2.7vw, 42px); font-weight: 700; line-height: 1.2; }
 .sobre .assinatura { border-left: 4px solid var(--verde); padding-left: 16px; font-size: 15px; }
 .assinatura strong { display: block; font-size: 22px; }
-.contato { background: var(--azul); color: white; }
+.contato { position: relative; background: var(--azul); color: white; }
+.circuito-contato {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: min(44%, 720px);
+  height: clamp(36px, 4.3vw, 66px);
+  pointer-events: none;
+}
+.circuito-contato svg { width: 100%; height: 100%; }
+.circuito-contato path { vector-effect: non-scaling-stroke; fill: none; stroke-width: 2; }
+.circuito-contato span {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border: 2px solid;
+  border-radius: 50%;
+  background: var(--azul);
+  transform: translate(-50%, -50%);
+}
+.circuito-contato span:nth-of-type(1) { left: 5%; top: 26.67%; color: #7097b8; }
+.circuito-contato span:nth-of-type(2) { left: 18%; top: 53.33%; color: var(--verde); }
+.circuito-contato span:nth-of-type(3) { left: 31%; top: 80%; color: #a6d4ee; }
+@media (max-width: 740px) {
+  .circuito-contato { width: 59%; height: 32px; }
+  .circuito-contato span { width: 8px; height: 8px; }
+}
 .contato .secao { grid-template-columns: 3fr 2fr; align-items: center; border-bottom: 1px solid #ffffff40; }
 .contato h2, .redes a:hover { color: var(--verde); }
 .canais { display: grid; justify-items: center; gap: 18px; }
