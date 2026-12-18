@@ -1,0 +1,68 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-900 0 1800 600">
+  <defs>
+    <linearGradient id="river">
+      <stop stop-color="#287ec3" stop-opacity=".05"/>
+      <stop offset=".55" stop-color="#69bee3"/>
+      <stop offset="1" stop-color="#c1d222"/>
+    </linearGradient>
+    <linearGradient id="pillar" x2="0" y2="1">
+      <stop stop-color="#e5f5ff"/>
+      <stop offset="1" stop-color="#6ea8d2"/>
+    </linearGradient>
+    <path id="stream" d="M-740 520 C-393 453 -239 628 64 402 Q130 358 264 369 L370 369"/>
+  </defs>
+  <g fill="none" stroke="url(#river)">
+    <path d="M-860 562 C-437 399 -207 648 64 402 S245 218 296 208" opacity=".18"/>
+    <path d="M-760 513 C-326 510 -210 588 64 402 S449 416 721 196" opacity=".42"/>
+    <path d="M-760 558 C-321 433 -172 599 64 402 C182 312 282 481 718 305" opacity=".44"/>
+    <path d="M-760 566 C-221 399 -239 668 64 402 C236 265 220 474 778 425" opacity=".3"/>
+    <use href="#stream" stroke-width="2"/>
+    <g stroke="#82c6eb" opacity=".25" stroke-dasharray="3 8">
+      <path d="M62 165H405 M62 233H405 M62 301H405"/>
+    </g>
+  </g>
+  <g>
+    <circle cx="-602.9" cy="504.3" r="2" fill="#72b4df" opacity="0.32"/>
+    <circle cx="-523.7" cy="504.5" r="3" fill="#72b4df" opacity="0.39"/>
+    <circle cx="-442.6" cy="510.0" r="4" fill="#72b4df" opacity="0.46"/>
+    <circle cx="-375.2" cy="516.4" r="2" fill="#c1d222" opacity="0.52"/>
+    <circle cx="-277.1" cy="522.2" r="3" fill="#72b4df" opacity="0.60"/>
+    <circle cx="-214.1" cy="519.5" r="4" fill="#72b4df" opacity="0.66"/>
+    <circle cx="-136.2" cy="505.2" r="2" fill="#72b4df" opacity="0.73"/>
+    <circle cx="-60.3" cy="477.3" r="3" fill="#c1d222" opacity="0.80"/>
+    <circle cx="-29.4" cy="462.0" r="4" fill="#72b4df" opacity="0.83"/>
+    <circle cx="9.3" cy="439.6" r="2" fill="#72b4df" opacity="0.87"/>
+    <circle cx="53.2" cy="410.0" r="3" fill="#72b4df" opacity="0.92"/>
+    <circle cx="118.9" cy="377.8" r="4" fill="#c1d222" opacity="0.98"/>
+    <circle cx="220.9" cy="366.9" r="2" fill="#72b4df" opacity="1.00"/>
+  </g>
+  <g id="brand">
+    <g fill="url(#pillar)">
+      <rect x="113" y="293" width="37" height="76" rx="3"/>
+      <rect x="169" y="246" width="37" height="123" rx="3"/>
+      <rect x="225" y="267" width="37" height="102" rx="3"/>
+      <rect x="281" y="191" width="37" height="178" rx="3"/>
+      <rect x="337" y="134" width="37" height="235" rx="3" fill="#c1d222"/>
+    </g>
+    <g stroke="#c1d222" stroke-width="8" stroke-linecap="round" fill="none">
+      <path d="M370 365 Q395 166 507 93 M370 365 Q422 216 531 195 M370 365 Q425 281 507 280"/>
+      <g fill="#031838">
+        <circle cx="507" cy="93" r="13"/>
+        <circle cx="531" cy="195" r="13"/>
+        <circle cx="507" cy="280" r="13"/>
+      </g>
+    </g>
+  </g>
+  <g>
+    <path d="M64 402 Q76 311 131 265 L187 218 L243 239 L299 163 L355 106" fill="none" stroke="#8abada" stroke-width="2"/>
+    <g fill="#031838" stroke="#a6d4ee" stroke-width="3">
+      <circle cx="131" cy="265" r="5"/>
+      <circle cx="187" cy="218" r="5"/>
+      <circle cx="243" cy="239" r="5"/>
+      <circle cx="299" cy="163" r="5"/>
+      <circle cx="355" cy="106" r="6" stroke="#c1d222"/>
+    </g>
+    <circle cx="64" cy="402" r="6" fill="#c1d222"/>
+  </g>
+</svg>

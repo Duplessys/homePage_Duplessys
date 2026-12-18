@@ -14,6 +14,12 @@ Texto de apoio proposto para a abertura
 
 Ações propostas — **Conhecer projetos** e **Conversar sobre meu projeto**.
 
+## Princípio de comunicação
+
+**O óbvio não existe.** Partir de situações que o visitante reconhece e explicar o que ele pode descobrir com os dados que já registra. Apresentar a utilidade da solução antes dos termos técnicos.
+
+Em “O que fazemos”, abrir a conversa com **Todo projeto começa com uma pergunta. Qual é a sua?**
+
 ## Quem chega e o que procura
 
 | Público prioritário | Pergunta do visitante | O que mostrar |
