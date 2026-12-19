@@ -1,0 +1,53 @@
+name: Preparar publicação da Duplessys
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pacote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Montar pacote do site
+        shell: python
+        run: |
+          from pathlib import Path
+          from shutil import copyfile
+
+          # Apenas os arquivos públicos. A pasta dist é criada durante a execução.
+          arquivos = [
+              "index.html", "robots.txt", "sitemap.xml",
+              "favicon.ico", "favicon.svg", "apple-touch-icon.png",
+              "css/style.css", "js/main.js",
+              "assets/fonts/OpenSans.woff2", "assets/fonts/OpenSans-OFL.txt",
+              "assets/icons/whatsapp.svg",
+              "assets/images/fluxo.svg", "assets/images/duplessys-compartilhamento.png",
+              "assets/logos/logoEscuro.webp", "assets/logos/logoTransparente.png",
+              "assets/portfolio/musica.webp", "assets/portfolio/operacao.webp",
+              "assets/portfolio/eventos-1.webp", "assets/portfolio/eventos-2.webp",
+              "assets/portfolio/emendas.webp", "assets/portfolio/emendas-en.webp",
+              "assets/portfolio/ab-health.webp", "assets/portfolio/pessoas.webp",
+          ]
+          for arquivo in arquivos:
+              destino = Path("dist") / arquivo
+              destino.parent.mkdir(parents=True, exist_ok=True)
+              copyfile(arquivo, destino)
+              print(arquivo)
+
+      - name: Disponibilizar ZIP para conferência
+        uses: actions/upload-artifact@v4
+        with:
+          name: Duplessys-Locaweb
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
